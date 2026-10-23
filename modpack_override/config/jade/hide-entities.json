@@ -6,9 +6,9 @@
     "minecraft:interaction",
     "minecraft:text_display",
     "minecraft:lightning_bolt",
-    "tcrcore:fake_sky_golem",
-    "tcrcore:fake_end_golem",
-    "tcrcore:tcr_mimic",
-    "tcrcore:chronos_sol"
+    "cr_core:fake_sky_golem",
+    "cr_core:fake_end_golem",
+    "cr_core:cr_mimic",
+    "cr_core:chronos_sol"
   ]
 }

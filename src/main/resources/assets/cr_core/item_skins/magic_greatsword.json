@@ -1,0 +1,11 @@
+{
+    "trail": {
+    	"color": [100,100,100],
+    	"begin_pos": [0.0, 0.0, -0.1],
+    	"end_pos": [0.0, 0.0, -2.5],
+    	"lifetime": 4,
+		"interpolations": 1,
+    	"texture_path": "cr_core:textures/trail/magictrail.png",
+    	"particle_type": "efn:bloom_trail"
+    }
+}

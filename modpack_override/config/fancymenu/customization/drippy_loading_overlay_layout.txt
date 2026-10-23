@@ -13,7 +13,7 @@ layout-meta {
 }
 
 menu_background {
-  image_path = [source:location]tcrcore:textures/gui/loading_en.png
+  image_path = [source:location]cr_core:textures/gui/loading_en.png
   slide = false
   repeat_texture = false
   parallax = false
@@ -44,7 +44,7 @@ layout_action_executable_blocks {
 }
 
 element {
-  source = [source:location]tcrcore:textures/gui/loading_zh.png
+  source = [source:location]cr_core:textures/gui/loading_zh.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -93,9 +93,9 @@ element {
 
 element {
   bar_color = #5295FFFF
-  bar_texture = [source:location]tcrcore:textures/gui/loading_progress_fg.png
+  bar_texture = [source:location]cr_core:textures/gui/loading_progress_fg.png
   background_color = #ABC8F7FF
-  background_texture = [source:location]tcrcore:textures/gui/loading_progress_bg.png
+  background_texture = [source:location]cr_core:textures/gui/loading_progress_bg.png
   direction = right
   progress_for_element_anchor = false
   progress_source = {"placeholder":"game_loading_progress"}
@@ -247,4 +247,3 @@ vanilla_button {
   is_hidden = true
   automated_button_clicks = 0
 }
-

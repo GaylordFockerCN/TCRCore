@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "aether:golden_oak_leaves"
+  },
+  "base": {
+    "item": "minecraft:netherite_sword"
+  },
+  "result": {
+    "item": "cr_core:lux_jadae"
+  },
+  "template": {
+    "item": "cr_core:nine_heaven_darksteel"
+  }
+}

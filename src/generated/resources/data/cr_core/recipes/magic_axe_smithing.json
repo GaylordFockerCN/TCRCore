@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "cr_core:ancient_oracle_fragment"
+  },
+  "base": {
+    "item": "cr_core:magmaheart"
+  },
+  "result": {
+    "item": "cr_core:magic_axe"
+  },
+  "template": {
+    "item": "minecraft:nether_star"
+  }
+}

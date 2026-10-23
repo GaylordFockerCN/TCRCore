@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "ba_bt:land_tower",
+    "ba_bt:ocean_tower",
+    "ba_bt:core_tower",
+    "cr_core:gate_of_disaster",
+    "nightfall_invade:gate_of_disaster",
+    "lost_aether_content:platinum_dungeon"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "cr_core:block/altar_block"
+    }
+  }
+}

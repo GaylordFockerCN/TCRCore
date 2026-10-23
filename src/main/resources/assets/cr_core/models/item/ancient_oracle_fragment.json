@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "cr_core:item/ancient_oracle_fragment"
+  }
+}

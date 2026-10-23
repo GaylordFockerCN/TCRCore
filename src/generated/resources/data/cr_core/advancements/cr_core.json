@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "cr_core": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "cataclysm:textures/block/azure_seastone_bricks.png",
+    "description": {
+      "translate": "advancement.cr_core.cr_core.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "cataclysm:storm_eye"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancement.cr_core.cr_core"
+    }
+  },
+  "requirements": [
+    [
+      "cr_core"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

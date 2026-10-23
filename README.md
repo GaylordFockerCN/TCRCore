@@ -1,3 +1,9 @@
+# CR Core
+
+Mod ID: `cr_core`. Java package: `com.p1nero.crcore`.
+
+This refactor removes the quest system and NPC dialogue integration without legacy compatibility. See [the refactor guide](docs/cr-core-refactor.md) for the package layout and behavior changes.
+
 This is the core mod of [The Casket of Reveries](https://www.curseforge.com/minecraft/modpacks/nightfallcraft-the-casket-of-reveries) modpack.
 
 

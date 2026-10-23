@@ -13,7 +13,7 @@ layout-meta {
 }
 
 menu_background {
-  image_path = [source:location]tcrcore:textures/menu/bg/bg_anim.gif
+  image_path = [source:location]cr_core:textures/menu/bg/bg_anim.gif
   slide = false
   repeat_texture = false
   parallax = false
@@ -44,7 +44,7 @@ layout_action_executable_blocks {
 }
 
 element {
-  source = [source:location]tcrcore:textures/menu/title_zh.png
+  source = [source:location]cr_core:textures/menu/title_zh.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -90,7 +90,7 @@ element {
 }
 
 element {
-  source = [source:location]tcrcore:textures/menu/title.png
+  source = [source:location]cr_core:textures/menu/title.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -138,13 +138,13 @@ element {
   button_element_executable_block_identifier = 35f2acbb-c5b0-45e9-b48a-d3c1ee911c4c-1765187457453
   [executable_action_instance:cc2c1399-b20b-4a21-ac94-a21b6a061265-1765187524706][action_type:quitgame] = 
   [executable_block:35f2acbb-c5b0-45e9-b48a-d3c1ee911c4c-1765187457453][type:generic] = [executables:cc2c1399-b20b-4a21-ac94-a21b6a061265-1765187524706;]
-  backgroundnormal = [source:location]tcrcore:textures/menu/buttons5.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/buttons5_highlight.png
+  backgroundnormal = [source:location]cr_core:textures/menu/buttons5.png
+  backgroundhovered = [source:location]cr_core:textures/menu/buttons5_highlight.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  description = {"placeholder":"local","values":{"key":"button.tcrcore.menu.exit"}}
+  description = {"placeholder":"local","values":{"key":"button.cr_core.menu.exit"}}
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = c5e82fb6-747c-4fd4-9a8c-3105fe125566-1765187457453
@@ -198,15 +198,15 @@ element {
   button_element_executable_block_identifier = 8ea03636-c524-46ad-a2af-9b9348fb0ad7-1773651155155
   [executable_action_instance:aafa1f0c-574a-4057-960a-b3da393f27c4-1773651345489][action_type:openlink] = https://discord.gg/UfVF8b2GFk
   [executable_block:8ea03636-c524-46ad-a2af-9b9348fb0ad7-1773651155155][type:generic] = [executables:aafa1f0c-574a-4057-960a-b3da393f27c4-1773651345489;]
-  backgroundnormal = [source:location]tcrcore:textures/menu/discord.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/discord_highlight.png
-  background_texture_inactive = [source:location]tcrcore:textures/menu/discord.png
+  backgroundnormal = [source:location]cr_core:textures/menu/discord.png
+  backgroundhovered = [source:location]cr_core:textures/menu/discord_highlight.png
+  background_texture_inactive = [source:location]cr_core:textures/menu/discord.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   hoverlabel = 
-  description = {"placeholder":"local","values":{"key":"button.tcrcore.menu.discord"}}
+  description = {"placeholder":"local","values":{"key":"button.cr_core.menu.discord"}}
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = 32511ae6-9784-4272-aeb5-963de99988c2-1773651155155
@@ -317,8 +317,8 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 6f0b1e13-a395-49d3-b896-07c1960ce957-1762542345429
   [executable_block:6f0b1e13-a395-49d3-b896-07c1960ce957-1762542345429][type:generic] = [executables:]
-  backgroundnormal = [source:location]tcrcore:textures/menu/banner.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/banner_hovering.png
+  backgroundnormal = [source:location]cr_core:textures/menu/banner.png
+  backgroundhovered = [source:location]cr_core:textures/menu/banner_hovering.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
@@ -377,13 +377,13 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 6f010856-e104-4955-9ece-ee16023cf4cf-1762542345429
   [executable_block:6f010856-e104-4955-9ece-ee16023cf4cf-1762542345429][type:generic] = [executables:]
-  backgroundnormal = [source:location]tcrcore:textures/menu/buttons2.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/buttons2_highlight.png
+  backgroundnormal = [source:location]cr_core:textures/menu/buttons2.png
+  backgroundhovered = [source:location]cr_core:textures/menu/buttons2_highlight.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  description = {"placeholder":"local","values":{"key":"button.tcrcore.menu.accessibility"}}
+  description = {"placeholder":"local","values":{"key":"button.cr_core.menu.accessibility"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 78158d83-79b8-48d8-9870-a32ef5be30e9-1762542345429
   [loading_requirement_container_meta:78158d83-79b8-48d8-9870-a32ef5be30e9-1762542345429] = [groups:][instances:]
@@ -437,8 +437,8 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 21fc5702-d1a6-4100-ad1d-324bc4d72862-1762542345427
   [executable_block:21fc5702-d1a6-4100-ad1d-324bc4d72862-1762542345427][type:generic] = [executables:]
-  backgroundnormal = [source:location]tcrcore:textures/menu/text1.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/text1_highlight.png
+  backgroundnormal = [source:location]cr_core:textures/menu/text1.png
+  backgroundhovered = [source:location]cr_core:textures/menu/text1_highlight.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
@@ -554,13 +554,13 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 1251e5c3-6827-415d-91f9-2dfc81ae940a-1762542345429
   [executable_block:1251e5c3-6827-415d-91f9-2dfc81ae940a-1762542345429][type:generic] = [executables:]
-  backgroundnormal = [source:location]tcrcore:textures/menu/buttons4.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/buttons4_highlight.png
+  backgroundnormal = [source:location]cr_core:textures/menu/buttons4.png
+  backgroundhovered = [source:location]cr_core:textures/menu/buttons4_highlight.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  description = {"placeholder":"local","values":{"key":"button.tcrcore.menu.mods"}}
+  description = {"placeholder":"local","values":{"key":"button.cr_core.menu.mods"}}
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = 3f77560b-5c4f-4e8f-8558-072123343656-1762542345429
@@ -615,8 +615,8 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 2b1c0c00-0dc4-40c4-a49d-00ad5481e63d-1762542345427
   [executable_block:2b1c0c00-0dc4-40c4-a49d-00ad5481e63d-1762542345427][type:generic] = [executables:]
-  backgroundnormal = [source:location]tcrcore:textures/menu/text2.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/text2_highlight.png
+  backgroundnormal = [source:location]cr_core:textures/menu/text2.png
+  backgroundhovered = [source:location]cr_core:textures/menu/text2_highlight.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
@@ -732,13 +732,13 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = d695b887-96b0-4ef6-a185-475c36bdc352-1762542345429
   [executable_block:d695b887-96b0-4ef6-a185-475c36bdc352-1762542345429][type:generic] = [executables:]
-  backgroundnormal = [source:location]tcrcore:textures/menu/buttons1.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/buttons1_highlight.png
+  backgroundnormal = [source:location]cr_core:textures/menu/buttons1.png
+  backgroundhovered = [source:location]cr_core:textures/menu/buttons1_highlight.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  description = {"placeholder":"local","values":{"key":"button.tcrcore.menu.language"}}
+  description = {"placeholder":"local","values":{"key":"button.cr_core.menu.language"}}
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = 15f735bb-51e9-4e42-8dc8-37e3b4bb8422-1762542345429
@@ -793,13 +793,13 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 865e3220-9cfc-42ce-81f0-3fe581276d84-1762542345429
   [executable_block:865e3220-9cfc-42ce-81f0-3fe581276d84-1762542345429][type:generic] = [executables:]
-  backgroundnormal = [source:location]tcrcore:textures/menu/buttons3.png
-  backgroundhovered = [source:location]tcrcore:textures/menu/buttons3_highlight.png
+  backgroundnormal = [source:location]cr_core:textures/menu/buttons3.png
+  backgroundhovered = [source:location]cr_core:textures/menu/buttons3_highlight.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  description = {"placeholder":"local","values":{"key":"button.tcrcore.menu.settings"}}
+  description = {"placeholder":"local","values":{"key":"button.cr_core.menu.settings"}}
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = 607a6d16-2349-4ed6-8dd6-cec2b9954da4-1762542345429
@@ -850,4 +850,3 @@ vanilla_button {
   is_hidden = false
   automated_button_clicks = 0
 }
-

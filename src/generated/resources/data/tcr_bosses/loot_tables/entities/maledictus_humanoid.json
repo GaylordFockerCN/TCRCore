@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tcrcore:soul_fragment"
+          "name": "cr_core:soul_fragment"
         }
       ],
       "rolls": {

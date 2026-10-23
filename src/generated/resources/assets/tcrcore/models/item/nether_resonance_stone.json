@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "tcrcore:item/nether_resonance_stone"
-  }
-}

@@ -3,7 +3,7 @@
   "structure.ba_bt.land_tower": "大地の塔（land_tower）",
   "structure.ba_bt.ocean_tower": "海洋の塔（ocean_tower）",
   "structure.ba_bt.core_tower": "烽火の塔（core_tower）",
-  "structure.tcrcore.gate_of_disaster": "災禍の門（gate_of_disaster）",
+  "structure.cr_core.gate_of_disaster": "災禍の門（gate_of_disaster）",
   "structure.lost_aether_content.platinum_dungeon": "白金遺跡（platinum_dungeon）",
   "structure.tlc.lost_castle": "終焉の門",
   "structure.betterfortresses.fortress": "ネザー要塞",
@@ -488,4 +488,3 @@
   "structure.mowziesmobs.umvuthana_grove": "BOSS【ウムヴーサナ】",
   "structure.mowziesmobs.monastery": "【雕刻家—大師トンビ】修道院"
 }
-

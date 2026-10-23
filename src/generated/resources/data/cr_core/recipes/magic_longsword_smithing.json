@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "cr_core:ancient_oracle_fragment"
+  },
+  "base": {
+    "item": "cr_core:glacis_jadae"
+  },
+  "result": {
+    "item": "cr_core:magic_longsword"
+  },
+  "template": {
+    "item": "minecraft:nether_star"
+  }
+}

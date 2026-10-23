@@ -39,9 +39,9 @@ layout_action_executable_blocks {
 
 element {
   bar_color = #5295FFFF
-  bar_texture = [source:location]tcrcore:textures/gui/loading_progress_fg.png
+  bar_texture = [source:location]cr_core:textures/gui/loading_progress_fg.png
   background_color = #ABC8F7FF
-  background_texture = [source:location]tcrcore:textures/gui/loading_progress_bg.png
+  background_texture = [source:location]cr_core:textures/gui/loading_progress_bg.png
   direction = right
   progress_for_element_anchor = false
   progress_source = {"placeholder":"world_load_progress"}
@@ -193,4 +193,3 @@ vanilla_button {
   is_hidden = true
   automated_button_clicks = 0
 }
-

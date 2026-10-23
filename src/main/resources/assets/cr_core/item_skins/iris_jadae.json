@@ -1,0 +1,15 @@
+{
+  "renderer": "epic_fight_avalon:mesh_item",
+  "texture": "cr_core:textures/item/weapon/iris_jadae.png",
+  "mesh_main":"cr_core:weapon/iris_jadae",
+  "trail": {
+    "color": [128, 128, 128],
+    "begin_pos": [0.0, 0.0, -0.9],
+    "end_pos": [0.0, 0.1, -2.35],
+    "lifetime": 5,
+    "interpolations": 1,
+    "texture_path": "cr_core:textures/trail/swing_trailsky.png",
+    "particle_type": "efn:bloom_trail"
+  },
+  "appeared_in_afterimage":false
+}

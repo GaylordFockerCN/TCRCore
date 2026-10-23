@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tcrcore:netherite_fragment"
+          "name": "cr_core:netherite_fragment"
         }
       ],
       "rolls": {

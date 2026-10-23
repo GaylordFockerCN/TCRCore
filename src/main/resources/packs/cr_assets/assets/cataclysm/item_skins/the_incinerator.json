@@ -1,0 +1,21 @@
+{
+  "renderer": "cr_core:incinerator",
+  "trail": {
+    "color": [100,100,100],
+    "begin_pos": [0.0, 0.0, -0.5],
+    "end_pos": [0.0, -0.24, -3.0],
+    "lifetime": 7,
+    "interpolations": 4,
+    "texture_path": "p1nero_ec:textures/particle/flame_trail.png",
+    "particle_type": "efn:bloom_trail"
+  },
+  "transforms": {
+    "mainhand": {
+      "Tool_R": {
+        "translation": [0.0, 0.0, -0.13],
+        "rotation": [-90.0, 0.0, 0.0],
+        "scale": [1, 1, 1]
+      }
+    }
+  }
+}

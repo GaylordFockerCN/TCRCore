@@ -1,0 +1,21 @@
+{
+  "type": "cr_core:real_type",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "cr_core:real",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:water",
+          "height": 63
+        },
+        {
+          "block": "minecraft:barrier",
+          "height": 1
+        }
+      ]
+    }
+  }
+}

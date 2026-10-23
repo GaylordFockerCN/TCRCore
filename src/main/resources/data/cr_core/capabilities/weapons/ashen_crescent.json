@@ -1,0 +1,14 @@
+{
+	"attributes":
+	{
+		"common":
+		{
+			"armor_negation":15.0,
+			"damage_bonus":15.0,
+			"max_strikes":5,
+			"speed_bonus":0.9,
+			"impact":4.7
+		}
+	},
+	"type":"cr_core:falchion"
+}

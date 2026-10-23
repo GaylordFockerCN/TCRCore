@@ -1,0 +1,8 @@
+{
+  "sound.tcr.clap": {
+    "sounds": [
+      "cr_core:common/clap"
+    ],
+    "subtitle": "subtitles.cr_core.sound.clap"
+  }
+}

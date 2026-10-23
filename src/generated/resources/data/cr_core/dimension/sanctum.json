@@ -1,0 +1,11 @@
+{
+  "type": "cr_core:sanctum_type",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "cr_core:air"
+    },
+    "settings": "cr_core:sea"
+  }
+}

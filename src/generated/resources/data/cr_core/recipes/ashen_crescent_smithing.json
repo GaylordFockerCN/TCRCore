@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "bosses_of_mass_destruction:void_thorn"
+  },
+  "base": {
+    "item": "epicfight:netherite_spear"
+  },
+  "result": {
+    "item": "cr_core:ashen_crescent"
+  },
+  "template": {
+    "item": "cr_core:blood_lotus"
+  }
+}

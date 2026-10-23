@@ -4,7 +4,7 @@
   "structure.ba_bt.ocean_tower": "海洋高塔",
   "structure.betteroceanmonuments.ocean_monument": "海底神殿",
   "structure.ba_bt.core_tower": "炉心高塔",
-  "structure.tcrcore.gate_of_disaster": "灾祸之门",
+  "structure.cr_core.gate_of_disaster": "灾祸之门",
   "structure.lost_aether_content.platinum_dungeon": "白金之城",
   "structure.tlc.lost_castle": "终界门扉",
   "structure.betterfortresses.fortress": "地狱堡垒",
@@ -430,4 +430,3 @@
   "structure.bosses_of_mass_destruction.gauntlet_arena": "boss【下界铁掌竞技场】",
   "structure.bosses_of_mass_destruction.obsidilith_arena": "boss【黑曜石柱】黑曜石竞技场"
 }
-

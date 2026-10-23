@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "mowziesmobs:sol_visage"
+  },
+  "base": {
+    "item": "epicfight:uchigatana"
+  },
+  "result": {
+    "item": "cr_core:purging_swallow"
+  },
+  "template": {
+    "item": "cr_core:blood_lotus"
+  }
+}

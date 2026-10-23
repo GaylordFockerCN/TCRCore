@@ -29,11 +29,11 @@
   },
   "respawnableStructures": {
     "desc:": "List of structure IDs(or tags of structures) that should respawn always respawn, no matter if a player build sth inside, has a portal there etc.: e.g. minecraft:mansion",
-    "respawnableStructures": ["#tcrcore:respawnable"]
+    "respawnableStructures": ["#cr_core:respawnable"]
   },
   "blacklistedStructures": {
     "desc:": "List of blacklisted structures(or tags of structures), those won't respawn ever: e.g. minecraft:mansion   Seperate multiple entries by , ",
-    "blacklistedStructures": ["#tcrcore:respawnable"]
+    "blacklistedStructures": ["#cr_core:respawnable"]
   },
   "whitelist": {
     "desc:": "Changes the structure blacklist to a whitelist, default: false",

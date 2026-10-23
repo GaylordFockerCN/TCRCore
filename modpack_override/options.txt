@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"true"
-resourcePacks:["vanilla","mod_resources","Moonlight Mods Dynamic Assets","file/xali\u0027s Enhanced Vanilla -1.11.2b-rev.54d51d4.zip","file/EclecticTrove-1.20.1-1.3.0.zip","file/Vulmoons calaclysm remake_0.5.zip","file/true_nitwit_texture.zip","file/OurStory FTB Theme - 2.0 - 1.20.1.zip","file/Stay_True_1.20.zip","file/MandalasGUI+Dakmode_1.21.8_v2.5.zip","file/Mandalas GUI - Dark Mode KOTS Compat 2.8.zip","custom_models","efn_enhance_must","tcr_assets","i18n","zh_cn_patch"]
+resourcePacks:["vanilla","mod_resources","Moonlight Mods Dynamic Assets","file/xali\u0027s Enhanced Vanilla -1.11.2b-rev.54d51d4.zip","file/EclecticTrove-1.20.1-1.3.0.zip","file/Vulmoons calaclysm remake_0.5.zip","file/true_nitwit_texture.zip","file/Stay_True_1.20.zip","file/MandalasGUI+Dakmode_1.21.8_v2.5.zip","file/Mandalas GUI - Dark Mode KOTS Compat 2.8.zip","custom_models","efn_enhance_must","cr_assets","i18n","zh_cn_patch"]
 incompatibleResourcePacks:["file/xali\u0027s Enhanced Vanilla -1.11.2b-rev.54d51d4.zip","file/MandalasGUI+Dakmode_1.21.8_v2.5.zip"]
 lastServer:
 lang:en_us
@@ -261,7 +261,6 @@ key_key.cataclysm.helmet_ability:key.keyboard.c
 key_key.cataclysm.chestplate_ability:key.keyboard.y
 key_key.cataclysm.boots_ability:key.keyboard.v
 key_key.ftbteams.open_gui:key.keyboard.unknown
-key_key.ftbquests.quests:key.keyboard.i
 key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown
 key_artifacts.key.night_vision_goggles.toggle:key.keyboard.unknown
 key_artifacts.key.universal_attractor.toggle:key.keyboard.unknown
@@ -368,9 +367,8 @@ key_key.efn.demon:key.mouse.right
 key_key.p1nero_ec.skill_1:key.keyboard.1
 key_key.p1nero_ec.skill_2:key.keyboard.2
 key_key.p1nero_ec.skill_3:key.keyboard.3
-key_key.tcrcore.riptide:key.keyboard.left.alt
-key_key.tcrcore.show_quests:key.keyboard.j
-key_key.tcrcore.exit_spectator:key.keyboard.escape
+key_key.cr_core.riptide:key.keyboard.left.alt
+key_key.cr_core.exit_spectator:key.keyboard.escape
 key_keybind.invmove.toggleMove:key.keyboard.unknown
 soundCategory_master:1.0
 soundCategory_music:1.0

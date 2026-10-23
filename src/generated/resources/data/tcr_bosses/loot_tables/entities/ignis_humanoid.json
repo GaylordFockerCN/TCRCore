@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tcrcore:flame_fragment"
+          "name": "cr_core:flame_fragment"
         }
       ],
       "rolls": {

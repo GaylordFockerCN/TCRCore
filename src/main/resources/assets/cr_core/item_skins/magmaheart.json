@@ -1,0 +1,11 @@
+{
+    "trail": {
+    	"color": [125,125,125],
+    	"begin_pos": [0.0, 0.0, -0.2],
+    	"end_pos": [0.0, 0.0, -1.0],
+    	"lifetime": 4,
+		"interpolations": 5,
+    	"texture_path": "cr_core:textures/trail/swing_trailnether.png",
+    	"particle_type": "efn:bloom_trail"
+    }
+}

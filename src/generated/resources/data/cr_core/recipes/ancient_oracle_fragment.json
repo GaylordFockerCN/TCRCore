@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "cr_core:cataclysm_humanoid_boss_drop"
+    },
+    {
+      "tag": "cr_core:cataclysm_humanoid_boss_drop"
+    },
+    {
+      "tag": "cr_core:cataclysm_humanoid_boss_drop"
+    },
+    {
+      "tag": "cr_core:cataclysm_humanoid_boss_drop"
+    }
+  ],
+  "result": {
+    "item": "cr_core:ancient_oracle_fragment"
+  }
+}

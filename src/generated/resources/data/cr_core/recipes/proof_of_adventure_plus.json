@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cr_core:abyss_fragment"
+    },
+    {
+      "item": "cr_core:storm_fragment"
+    },
+    {
+      "item": "cr_core:flame_fragment"
+    },
+    {
+      "item": "cr_core:mech_fragment"
+    },
+    {
+      "item": "cr_core:soul_fragment"
+    },
+    {
+      "item": "cr_core:desert_fragment"
+    },
+    {
+      "item": "cr_core:ender_fragment"
+    },
+    {
+      "item": "cr_core:netherite_fragment"
+    },
+    {
+      "item": "cr_core:divine_fragment"
+    }
+  ],
+  "result": {
+    "item": "cr_core:proof_of_adventure_plus"
+  }
+}

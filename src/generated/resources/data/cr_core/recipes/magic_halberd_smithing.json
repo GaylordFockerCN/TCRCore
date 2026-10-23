@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "cr_core:ancient_oracle_fragment"
+  },
+  "base": {
+    "item": "cr_core:ashen_crescent"
+  },
+  "result": {
+    "item": "cr_core:magic_halberd"
+  },
+  "template": {
+    "item": "minecraft:nether_star"
+  }
+}

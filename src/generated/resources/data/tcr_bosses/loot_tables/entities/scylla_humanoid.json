@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tcrcore:storm_fragment"
+          "name": "cr_core:storm_fragment"
         }
       ],
       "rolls": {

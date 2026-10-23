@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tcrcore:desert_fragment"
+          "name": "cr_core:desert_fragment"
         }
       ],
       "rolls": {

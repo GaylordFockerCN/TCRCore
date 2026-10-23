@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "loader": "forge:obj",
+    "model": "cr_core:models/item/obj/magic_katana_sheath.obj",
+        "flip_v": true
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "cr_core:item/magic_katana_sheath"
+      },
+      "gui_light": "front"
+    }
+  }
+}

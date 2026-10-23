@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tcrcore:ender_fragment"
+          "name": "cr_core:ender_fragment"
         }
       ],
       "rolls": {

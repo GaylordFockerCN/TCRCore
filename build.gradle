@@ -246,7 +246,6 @@ dependencies {
     implementation fg.deobf("curse.maven:sword-soaring-1011068:7305158")
     implementation fg.deobf("curse.maven:epic-fight-dodge-parry-reward-1304607:7685159")
     implementation fg.deobf("curse.maven:epic-fight-avalon-1268823:7619938")
-    implementation fg.deobf("curse.maven:p1neros-dialogue-lib-1274526:7706756")
 //    implementation fg.deobf("curse.maven:entity-respawner-1363764:7971738")
     implementation fg.deobf("libs:entityrespawner:1.1.0")
 
@@ -255,7 +254,7 @@ dependencies {
     implementation fg.deobf("libs:tcr_bosses:1.1.11")
     implementation fg.deobf("libs:epicfight_awaken:1.2.6")
     implementation fg.deobf("libs:tcrmeshes:1.0.0")
-    implementation fg.deobf("curse.maven:epic-fight-the-mimic-1360684:7717502")
+    implementation fg.deobf("libs:mimic:1.0.7")
 
     //铁魔法
     runtimeOnly fg.deobf("curse.maven:playeranimator-658587:4587214")
@@ -271,6 +270,7 @@ dependencies {
 
     runtimeOnly fg.deobf("curse.maven:radiant-gear-602199:6029352")
 
+    runtimeOnly fg.deobf("curse.maven:p1neros-dialogue-lib-1274526:7706756")
     implementation fg.deobf("curse.maven:tudigong-wayfinder-1350265:7163705")
 //    implementation fg.deobf("curse.maven:tudigong-wayfinder-1350265:7076274")
     runtimeOnly fg.deobf("curse.maven:lithostitched-936015:6742615")//村庄插入
@@ -302,12 +302,9 @@ dependencies {
 
     runtimeOnly fg.deobf("curse.maven:patchouli-306770:6164575")
 
-    //ftb
-    implementation fg.deobf("curse.maven:ftb-quests-forge-289412:6829212")
+    // FTB Teams and its shared library are used by independent team gameplay.
     implementation fg.deobf("curse.maven:ftb-library-forge-404465:6807424")
     implementation fg.deobf("curse.maven:ftb-teams-forge-404468:6130786")
-    runtimeOnly fg.deobf("curse.maven:ftb-xmod-compat-889915:6402486")
-    runtimeOnly fg.deobf("curse.maven:certain-questing-additions-1372051:8048068")
 
     implementation fg.deobf("curse.maven:architectury-api-419699:5137938")
 

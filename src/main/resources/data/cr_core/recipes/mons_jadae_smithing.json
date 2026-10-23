@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "mowziesmobs:wrought_helmet"
+  },
+  "base": {
+    "item": "epicfight:netherite_greatsword"
+  },
+  "result": {
+    "item": "cr_core:mons_jadae"
+  },
+  "template": {
+    "item": "cr_core:nine_heaven_darksteel"
+  }
+}

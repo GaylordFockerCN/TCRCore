@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tcrcore:mech_fragment"
+          "name": "cr_core:mech_fragment"
         }
       ],
       "rolls": {

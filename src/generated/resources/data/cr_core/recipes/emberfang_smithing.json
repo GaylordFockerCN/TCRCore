@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "cataclysm:black_steel_ingot"
+  },
+  "base": {
+    "item": "epicfight:netherite_dagger"
+  },
+  "result": {
+    "item": "cr_core:emberfang"
+  },
+  "template": {
+    "item": "cr_core:blood_lotus"
+  }
+}

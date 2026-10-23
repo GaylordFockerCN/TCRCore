@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "tcrcore:proof_of_boss_rush",
-    "tcrcore:proof_of_adventure",
-    "tcrcore:proof_of_adventure_plus"
+    "cr_core:proof_of_boss_rush",
+    "cr_core:proof_of_adventure",
+    "cr_core:proof_of_adventure_plus"
   ]
 }

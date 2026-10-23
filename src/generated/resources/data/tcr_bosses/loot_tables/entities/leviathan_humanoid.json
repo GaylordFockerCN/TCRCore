@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tcrcore:abyss_fragment"
+          "name": "cr_core:abyss_fragment"
         }
       ],
       "rolls": {

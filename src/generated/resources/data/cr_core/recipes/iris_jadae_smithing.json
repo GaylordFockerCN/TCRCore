@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "minecraft:diamond"
+  },
+  "base": {
+    "item": "epicfight:netherite_spear"
+  },
+  "result": {
+    "item": "cr_core:iris_jadae"
+  },
+  "template": {
+    "item": "cr_core:nine_heaven_darksteel"
+  }
+}

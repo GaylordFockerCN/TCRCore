@@ -4,9 +4,9 @@
   "structure.ba_bt.ocean_tower": "Ocean Tower",
   "structure.betteroceanmonuments.ocean_monument": "Ocean Monument",
   "structure.ba_bt.core_tower": "Core Tower",
-  "structure.tcrcore.gate_of_disaster": "Gate of Disaster",
+  "structure.cr_core.gate_of_disaster": "Gate of Disaster",
   "structure.lost_aether_content.platinum_dungeon": "Platinum Dungeon",
-  "structure.tcrcore.underworld_arena": "Infernal Arena",
+  "structure.cr_core.underworld_arena": "Infernal Arena",
   "structure.tlc.lost_castle": "Gate of the End",
   "structure.betterfortresses.fortress": "Nether Fortress",
   "structure.irons_spellbooks.citadel": "Magic Citadel",
@@ -38,4 +38,3 @@
   "structure.bosses_of_mass_destruction.gauntlet_arena": "BOSS [Nether Gauntlet]",
   "structure.bosses_of_mass_destruction.obsidilith_arena": "BOSS[Obsidilith] Obsidilith Arena"
 }
-
