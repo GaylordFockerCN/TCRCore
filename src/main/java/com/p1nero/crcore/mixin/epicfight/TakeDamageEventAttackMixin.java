@@ -34,12 +34,12 @@ public abstract class TakeDamageEventAttackMixin extends AbstractPlayerEvent<Ser
             if(!PlayerDataManager.parried.get(serverPlayer)) {
                 PlayerDataManager.parried.put(serverPlayer, true);
             }
-            if(!PECPlayer.isValidWeapon(this.getPlayerPatch().getOriginal().getMainHandItem())) {
-                SkillContainer weaponInnate = getPlayerPatch().getSkill(SkillSlots.WEAPON_INNATE);
-                if(weaponInnate.hasSkill()) {
-                    weaponInnate.getSkill().setStackSynchronize(weaponInnate, weaponInnate.getStack() + 1);
-                }
-            }
+//            if(!PECPlayer.isValidWeapon(this.getPlayerPatch().getOriginal().getMainHandItem())) {
+//                SkillContainer weaponInnate = getPlayerPatch().getSkill(SkillSlots.WEAPON_INNATE);
+//                if(weaponInnate.hasSkill()) {
+//                    weaponInnate.getSkill().setStackSynchronize(weaponInnate, weaponInnate.getStack() + 1);
+//                }
+//            }
             //反弹凋零伤害
             TakeDamageEvent.Attack attackEvent = ((TakeDamageEvent.Attack)(Object)this);
             if(attackEvent.getDamageSource().getEntity() instanceof WitherBoss witherBoss) {

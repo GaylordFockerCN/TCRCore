@@ -48,14 +48,14 @@ public abstract class DodgeLocationIndicatorMixin extends LivingEntity {
                     PlayerDataManager.dodged.put(serverPlayer, true);
                 }
                 if(!PECPlayer.isValidWeapon(serverPlayerPatch.getOriginal().getMainHandItem())) {
-                    SkillContainer weaponInnate = serverPlayerPatch.getSkill(SkillSlots.WEAPON_INNATE);
-                    if(weaponInnate.hasSkill()) {
-                        weaponInnate.getSkill().setStackSynchronize(weaponInnate, weaponInnate.getStack() + 1);
-                    }
+//                    SkillContainer weaponInnate = serverPlayerPatch.getSkill(SkillSlots.WEAPON_INNATE);
+//                    if(weaponInnate.hasSkill()) {
+//                        weaponInnate.getSkill().setStackSynchronize(weaponInnate, weaponInnate.getStack() + 1);
+//                    }
                     PECPacketRelay.sendToPlayer(PECPacketHandler.INSTANCE, new AddAvlEntityAfterImageParticle(serverPlayer.getId()), serverPlayer);
                     serverPlayerPatch.getOriginal().connection.send(new ClientboundSoundPacket(EpicFightSounds.ENTITY_MOVE.getHolder().orElseThrow(), SoundSource.PLAYERS, serverPlayer.getX(), serverPlayer.getY(), serverPlayer.getZ(), 1.0F, 1.0F, serverPlayer.getRandom().nextInt()));
                 }
-                serverPlayerPatch.setStamina(serverPlayerPatch.getStamina() + 1);
+//                serverPlayerPatch.setStamina(serverPlayerPatch.getStamina() + 1);
             }
             if (!damageSource.is(EpicFightDamageTypeTags.BYPASS_DODGE)) {
                 this.entitypatch.onDodgeSuccess(damageSource, this.getBoundingBox().getCenter());

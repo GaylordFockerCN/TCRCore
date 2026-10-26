@@ -145,7 +145,7 @@ repositories {
     }
 
     maven {
-        url "https://cursemaven.com"
+        url "https://a.com"
         content {
             includeGroup "curse.maven"
         }
@@ -205,6 +205,7 @@ dependencies {
 //    implementation fg.deobf("curse.maven:registry-blocker-1118861:6998623")
     runtimeOnly ("libs:tcrmodfilter:1.0.4")
 //    implementation fg.deobf("libs:pbf:1.1.0")
+    implementation fg.deobf("libs:wind_spellbooks-1.20.1:1.0.3")
     implementation fg.deobf("curse.maven:p1neros-primal-arena-dimension-1369741:7147163")
     implementation fg.deobf("curse.maven:summoningrituals-671040:5446506")
 //    implementation ("curse.maven:preloading-tricks-1372086:7210447")
@@ -410,12 +411,9 @@ dependencies {
 //    implementation fg.deobf("curse.maven:epic-knights-armor-and-weapons-509041:7756534")//FIXME runData时需注释掉
 //    runtimeOnly(fg.deobf("curse.maven:armourers-workshop-229523:6965580"))//FIXME runData时需注释掉
 
-    runtimeOnly fg.deobf("curse.maven:domestication-innovation-591149:4911955")
     compileOnly(fg.deobf("curse.maven:armourers-workshop-229523:6965580"))
     runtimeOnly fg.deobf("curse.maven:citadel-331936:7476570")
-    compileOnly fg.deobf("curse.maven:domestication-innovation-591149:4911955")
     compileOnly fg.deobf("curse.maven:citadel-331936:7476570")
-    compileOnly fg.deobf("curse.maven:domestication-innovation-whitelist-1447219:7540479")
 
     runtimeOnly fg.deobf("curse.maven:prism-lib-638111:4650325")
     runtimeOnly fg.deobf("curse.maven:iceberg-520110:5838149")
