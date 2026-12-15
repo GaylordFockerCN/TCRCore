@@ -207,7 +207,6 @@ public class CRENLangGenerator extends CRLangProvider {
         this.addInfo("use_command_to_modify_limit1", "[Warning]: The maximum number of players has been reached. Please contact the administrator");
         this.addInfo("use_command_to_modify_limit2", "to use \"%s\" to modify the game rules.");
         this.addInfo("ocean_tower_breaking", "Ocean Tower is answering the Abyss... Please wait.");
-        this.addInfo("team_progress_synced", "Team progress synced!");
         this.addInfo("pet_respawn", "Player death detected, [%s] has respawned in sanctum...");
         this.addInfo("boss_will_respawn", "Boss will respawn in %ds...");
         this.addInfo("magic_sword_desc", "When playing air attack or dash attack, it will ignore cooldown and mana cost, automatically casting the equipped magic with half level.");

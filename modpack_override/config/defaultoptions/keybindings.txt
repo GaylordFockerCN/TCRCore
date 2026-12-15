@@ -165,7 +165,6 @@ key_key.cataclysm.ability:key.keyboard.x:NONE
 key_key.cataclysm.helmet_ability:key.keyboard.c:NONE
 key_key.cataclysm.chestplate_ability:key.keyboard.y:NONE
 key_key.cataclysm.boots_ability:key.keyboard.v:NONE
-key_key.ftbteams.open_gui:key.keyboard.unknown:NONE
 key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown:NONE
 key_artifacts.key.night_vision_goggles.toggle:key.keyboard.unknown:NONE
 key_artifacts.key.universal_attractor.toggle:key.keyboard.unknown:NONE

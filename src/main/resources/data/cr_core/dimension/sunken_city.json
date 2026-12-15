@@ -1,0 +1,18 @@
+{
+  "type": "cr_core:sunken_city",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "cataclysm_dimension:deep_ocean",
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ],
+      "features": false,
+      "lakes": false,
+      "structure_overrides": []
+    }
+  }
+}

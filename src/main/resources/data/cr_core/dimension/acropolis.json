@@ -1,0 +1,18 @@
+{
+  "type": "cr_core:acropolis",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "cataclysm_dimension:warm_ocean",
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ],
+      "features": false,
+      "lakes": false,
+      "structure_overrides": []
+    }
+  }
+}

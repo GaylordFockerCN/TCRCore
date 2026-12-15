@@ -24,7 +24,6 @@ import com.p1nero.crcore.worldgen.CRStructures;
 import com.p1nero.p1nero_ec.PEpicCataclysmMod;
 import com.p1nero.tcr_bosses.entity.TCRBossEntities;
 import com.wintercogs.beyonddimensions.common.init.BDItems;
-import dev.ftb.mods.ftbteams.api.event.TeamEvent;
 import java.util.List;
 import java.util.Locale;
 import net.genzyuro.uniqueaccessories.registry.UAItems;
@@ -145,9 +144,6 @@ public class CRCoreMod {
 
             PEpicCataclysmMod.theIncineratorLock = CRCoreMod.getInfo("pec_weapon_lock", WorldUtils.SAMSARA_NAME,
                     TCRBossEntities.IGNIS_HUMANOID.get().getDescription().copy().withStyle(ChatFormatting.RED)).withStyle(ChatFormatting.RED);
-
-            TeamEvent.PLAYER_JOINED_PARTY.register(PlayerEventListeners::onPlayerTeamChanged);
-            TeamEvent.CREATED.register(PlayerEventListeners::onTeamCreated);
         });
     }
 

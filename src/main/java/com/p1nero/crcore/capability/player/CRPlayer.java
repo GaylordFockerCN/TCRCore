@@ -2,7 +2,6 @@ package com.p1nero.crcore.capability.player;
 
 import com.github.L_Ender.cataclysm.init.ModItems;
 import com.p1nero.crcore.CRCoreMod;
-import com.p1nero.crcore.compat.ftb.FTBTeamUtils;
 import com.p1nero.crcore.network.CRPacketHandler;
 import com.p1nero.crcore.network.packet.clientbound.SyncCRPlayerPacket;
 import com.p1nero.crcore.util.ItemUtils;
@@ -149,29 +148,6 @@ public class CRPlayer {
         blessPos = NbtUtils.readBlockPos(tag.getCompound("blessPos"));
 
         sardine = tag.getInt("sardine");
-    }
-
-    /**
-     * 给ftb团队用的
-     */
-    public boolean copyFromFTBTeamMember(ServerPlayer serverPlayer) {
-        return copyFromFTBTeamMember(CRCapabilityProvider.getCRPlayer(serverPlayer));
-    }
-
-    /**
-     * @param old 被复制的
-     * @return 复制或被复制
-     */
-    public boolean copyFromFTBTeamMember(CRPlayer old) {
-        if(this == old) {
-            return false;
-        }
-        if (old.healthAdder < this.healthAdder) {
-            old.copyFrom(this);
-            return false;
-        }
-        this.copyFrom(old);
-        return true;
     }
 
     public void copyFrom(CRPlayer old) {
@@ -357,12 +333,7 @@ public class CRPlayer {
                 }
                 if (oldAdder < healthAdder) {
                     updateHealth(serverPlayer, true, oldAdder);
-                    FTBTeamUtils.syncDataToTeamMembers(serverPlayer);
                     ItemUtils.addItemEntity(serverPlayer, EpicSkillsItems.ABILIITY_STONE.get(), 2, ChatFormatting.GOLD.getColor());
-                    FTBTeamUtils.onlineTeamMembersDoIgnoreSelf(serverPlayer, member -> {
-                        CRCapabilityProvider.getCRPlayer(member).updateHealth(member, true, 0);
-                        ItemUtils.addItemEntity(member, EpicSkillsItems.ABILIITY_STONE.get(), 2, ChatFormatting.GOLD.getColor());
-                    });
 
                 } else {
                     serverPlayer.displayClientMessage(CRCoreMod.getInfo("nothing_happen_after_bless"), false);

@@ -303,10 +303,6 @@ dependencies {
 
     runtimeOnly fg.deobf("curse.maven:patchouli-306770:6164575")
 
-    // FTB Teams and its shared library are used by independent team gameplay.
-    implementation fg.deobf("curse.maven:ftb-library-forge-404465:6807424")
-    implementation fg.deobf("curse.maven:ftb-teams-forge-404468:6130786")
-
     implementation fg.deobf("curse.maven:architectury-api-419699:5137938")
 
 //    implementation fg.deobf("curse.maven:cupboard-326652:5470032")

@@ -1,0 +1,18 @@
+{
+  "type": "cr_core:soul_black_smith",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "cataclysm_dimension:soul_sand_valley",
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ],
+      "features": false,
+      "lakes": false,
+      "structure_overrides": []
+    }
+  }
+}

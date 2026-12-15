@@ -1,0 +1,18 @@
+{
+  "type": "cr_core:ruined_citadel",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "cataclysm_dimension:the_end",
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ],
+      "features": false,
+      "lakes": false,
+      "structure_overrides": []
+    }
+  }
+}

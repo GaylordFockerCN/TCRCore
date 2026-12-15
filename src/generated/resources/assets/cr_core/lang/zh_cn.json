@@ -117,7 +117,6 @@
   "info.cr_core.resonance_stone_working": "[%s]共鸣中...请耐心等待...",
   "info.cr_core.riptide_tutorial": "在水中按下§6[%s§6]键§f以释放§b激流",
   "info.cr_core.shake_penalty_warning": "[警告]:连续抖刀将增加耐力消耗！",
-  "info.cr_core.team_progress_synced": "团队进度同步！",
   "info.cr_core.temp_dragon_flute": "[临时龙之笛]：使用后将消耗！",
   "info.cr_core.time_used": "用时：[%s]",
   "info.cr_core.to_be_continue": "未完待续...",

@@ -11,7 +11,6 @@ import com.p1nero.crcore.CRCoreMod;
 import com.p1nero.crcore.capability.player.CRCapabilityProvider;
 import com.p1nero.crcore.capability.player.CRPlayer;
 import com.p1nero.crcore.capability.player.PlayerDataManager;
-import com.p1nero.crcore.compat.ftb.FTBTeamUtils;
 import com.p1nero.crcore.datagen.CRAdvancementData;
 import com.p1nero.crcore.entity.CREntities;
 import com.p1nero.crcore.entity.custom.fake_npc.fake_boss.FakeBossNpc;
@@ -39,9 +38,6 @@ import com.yesman.epicskills.registry.entry.EpicSkillsSkillTrees;
 import com.yesman.epicskills.skilltree.SkillTree;
 import com.yesman.epicskills.world.capability.SkillTreeProgression;
 import com.yungnickyoung.minecraft.betterendisland.world.IDragonFight;
-import dev.ftb.mods.ftbteams.api.Team;
-import dev.ftb.mods.ftbteams.api.event.PlayerJoinedPartyTeamEvent;
-import dev.ftb.mods.ftbteams.api.event.TeamCreatedEvent;
 import java.util.*;
 import net.blay09.mods.waystones.block.ModBlocks;
 import net.minecraft.ChatFormatting;
@@ -102,23 +98,6 @@ import yesman.epicfight.world.gamerule.EpicFightGameRules;
 
 @Mod.EventBusSubscriber(modid = CRCoreMod.MOD_ID)
 public class PlayerEventListeners {
-    public static void onPlayerTeamChanged(PlayerJoinedPartyTeamEvent playerJoinedPartyTeamEvent) {
-        ServerPlayer serverPlayer = playerJoinedPartyTeamEvent.getPlayer();
-        Team team = playerJoinedPartyTeamEvent.getTeam();
-        if(team == null) {
-            return;
-        }
-        FTBTeamUtils.syncDataFromTeam(serverPlayer, team);
-        if(!team.getOwner().equals(serverPlayer.getUUID())) {
-            serverPlayer.displayClientMessage(CRCoreMod.getInfo("join_party_warning").withStyle(ChatFormatting.GOLD), false);
-        }
-    }
-
-    public static void onTeamCreated(TeamCreatedEvent teamCreatedEvent) {
-        if(teamCreatedEvent.getTeam().isPartyTeam()) {
-            teamCreatedEvent.getCreator().displayClientMessage(CRCoreMod.getInfo("join_party_warning").withStyle(ChatFormatting.GOLD), false);
-        }
-    }
 
     @SubscribeEvent
     public static void onPlayerAdvancementEarn(AdvancementEvent.AdvancementEarnEvent event) {
@@ -154,10 +133,7 @@ public class PlayerEventListeners {
     public static void onPlayerLoggedIn(PlayerEvent.PlayerLoggedInEvent event) {
         Player player = event.getEntity();
         if (player instanceof ServerPlayer serverPlayer) {
-            //如果同步成功就不用发包了
-            if(!FTBTeamUtils.syncDataFromTeam(serverPlayer)) {
-                CRCapabilityProvider.syncPlayerDataToClient(serverPlayer);
-            }
+            CRCapabilityProvider.syncPlayerDataToClient(serverPlayer);
             CRPlayer.updateSardineCount(serverPlayer);
             initializePlayer(serverPlayer);
         }

@@ -27,6 +27,9 @@ import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import net.minecraft.world.level.levelgen.structure.StructureSet;
 
 public class CRDimensions {
+    public static final List<String> PRESETS = List.of("sanctum", "real", "ruined_citadel", "soul_black_smith",
+            "burning_arena", "ancient_factory", "sunken_city", "cursed_pyramid", "frosted_prison", "acropolis");
+
     public static final ResourceKey<Level> SANCTUM_LEVEL_KEY = ResourceKey.create(Registries.DIMENSION,
             ResourceLocation.fromNamespaceAndPath(CRCoreMod.MOD_ID, "sanctum"));
     public static final ResourceKey<LevelStem> SANCTUM_KEY = ResourceKey.create(Registries.LEVEL_STEM,

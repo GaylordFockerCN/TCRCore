@@ -85,8 +85,7 @@
     "ServerPlayerMixin",
     "leonidas.LeonidasEntityMixin",
     "leonidas.LeonidasForgeEventsMixin",
-    "multiplayer_boss_fight.BossManagerMixin",
-    "p1nero_ec.PECDataManagerMixin"
+    "multiplayer_boss_fight.BossManagerMixin"
   ],
   "client": [
     "summoningrituals.AltarRendererMixin",

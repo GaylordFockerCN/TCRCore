@@ -1,12 +1,10 @@
 package com.p1nero.crcore.compat.xaero;
 
 import com.p1nero.crcore.CRCoreMod;
-import com.p1nero.crcore.compat.ftb.FTBTeamUtils;
 import com.p1nero.crcore.network.CRPacketHandler;
 import com.p1nero.crcore.network.packet.clientbound.AddXaeroWaypointPacket;
 import com.p1nero.crcore.network.packet.clientbound.RemoveXaeroWaypointPacket;
 import com.p1nero.fast_tpa.network.PacketRelay;
-import dev.ftb.mods.ftbteams.api.Team;
 import java.io.IOException;
 import java.util.ArrayList;
 import net.minecraft.ChatFormatting;
@@ -44,28 +42,10 @@ public class XaeroWaypointUtils {
 
     public static void sendWaypoint(ServerPlayer player, String key, Component displayName, BlockPos pos, WaypointColor color, WaypointVisibilityType type) {
         PacketRelay.sendToPlayer(CRPacketHandler.INSTANCE, new AddXaeroWaypointPacket(key, displayName, pos, color, type), player);
-
-        Team team = FTBTeamUtils.getTeam(player);
-        if(team != null) {
-            team.getOnlineMembers().forEach(serverPlayer -> {
-                if(serverPlayer != player) {
-                    PacketRelay.sendToPlayer(CRPacketHandler.INSTANCE, new AddXaeroWaypointPacket(key, displayName, pos, color, type), serverPlayer);
-                }
-            });
-        }
     }
 
     public static void removeWaypoint(ServerPlayer player, String key, BlockPos pos) {
         PacketRelay.sendToPlayer(CRPacketHandler.INSTANCE, new RemoveXaeroWaypointPacket(key, pos), player);
-
-        Team team = FTBTeamUtils.getTeam(player);
-        if(team != null) {
-            team.getOnlineMembers().forEach(serverPlayer -> {
-                if(serverPlayer != player) {
-                    PacketRelay.sendToPlayer(CRPacketHandler.INSTANCE, new RemoveXaeroWaypointPacket(key, pos), serverPlayer);
-                }
-            });
-        }
     }
 
     @OnlyIn(Dist.CLIENT)

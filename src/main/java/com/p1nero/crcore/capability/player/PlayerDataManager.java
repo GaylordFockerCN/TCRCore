@@ -1,6 +1,5 @@
 package com.p1nero.crcore.capability.player;
 
-import com.p1nero.crcore.compat.ftb.FTBTeamUtils;
 import com.p1nero.crcore.network.CRPacketHandler;
 import com.p1nero.crcore.network.packet.clientbound.PersistentBoolDataSyncPacket;
 import com.p1nero.crcore.network.packet.clientbound.PersistentDoubleDataSyncPacket;
@@ -116,31 +115,14 @@ public class PlayerDataManager {
 
     public static void putData(Player player, String key, double value) {
         getCRPlayer(player).putDouble(key, value);
-
-//        if(player instanceof ServerPlayer serverPlayer) {
-//            FTBTeamUtils.onlineTeamMembersDo(serverPlayer, member -> {
-//                getCRPlayer(member).putDouble(key, value);
-//            });
-//        }
     }
 
     public static void putData(Player player, String key, String value) {
         getCRPlayer(player).putString(key, value);
-//        if(player instanceof ServerPlayer serverPlayer) {
-//            FTBTeamUtils.onlineTeamMembersDo(serverPlayer, member -> {
-//                getCRPlayer(member).putString(key, value);
-//            });
-//        }
     }
 
     public static void putData(Player player, String key, boolean value) {
         getCRPlayer(player).putBoolean(key, value);
-        //姑息做法。。。客户端还是不同步= =
-        if(player instanceof ServerPlayer serverPlayer) {
-            FTBTeamUtils.onlineTeamMembersDoIgnoreSelf(serverPlayer, member -> {
-                getCRPlayer(member).putBoolean(key, value);
-            });
-        }
     }
 
     public static boolean getBool(Player player, String key) {

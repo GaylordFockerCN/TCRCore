@@ -204,7 +204,6 @@ public class CRZHLangGenerator extends CRLangProvider {
         this.addInfo("use_command_to_modify_limit1", "[警告]:已达人数上限，请联系管理员");
         this.addInfo("use_command_to_modify_limit2", "使用\"%s\"以修改游戏规则。");
         this.addInfo("ocean_tower_breaking", "海洋塔正在响应深渊呼唤，请等待...");
-        this.addInfo("team_progress_synced", "团队进度同步！");
         this.addInfo("pet_respawn", "检测到玩家死亡，[%s] 已在主城重生...");
         this.addInfo("boss_will_respawn", "Boss将在 %ds 后重生...");
         this.addInfo("magic_sword_desc", "释放冲刺或跳跃攻击时将无视冷却无视法力值，自动释放所携带的魔法，但法术等级减半。");

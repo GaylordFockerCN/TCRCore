@@ -38,7 +38,6 @@ import com.p1nero.crcore.capability.player.CRPlayer;
 import com.p1nero.crcore.capability.player.PlayerDataManager;
 import com.p1nero.crcore.client.sound.WraithonMusicPlayer;
 import com.p1nero.crcore.combat.CRSkills;
-import com.p1nero.crcore.compat.ftb.FTBTeamUtils;
 import com.p1nero.crcore.entity.CREntities;
 import com.p1nero.crcore.entity.custom.boss_rush.BossRushManagerEntity;
 import com.p1nero.crcore.entity.custom.fake_npc.fake_end_golem.FakeEndGolem;
@@ -316,7 +315,7 @@ public class LivingEntityEventListeners {
                     ItemUtils.addItemEntity(player, ItemRegistry.ICY_FANG.get(), 1, ChatFormatting.BLUE.getColor().intValue());
                     ItemUtils.addItemEntity(player, Items.HEART_OF_THE_SEA, 1, ChatFormatting.AQUA.getColor().intValue());
                 } else if (livingEntity instanceof LeonidasEntity) {
-                    givePlayerAward(player, 1, false);
+                    givePlayerAward(player, 1);
                     ItemUtils.addItemEntity(player, ModItems.CURSED_EYE.get(), 1, ChatFormatting.DARK_GREEN.getColor().intValue());
                 } else if (livingEntity instanceof CoreGolem) {
                     givePlayerAward(player, 1, serverPlayer -> {
@@ -690,21 +689,10 @@ public class LivingEntityEventListeners {
         return item;
     }
 
-    public static void givePlayerAward(ServerPlayer player, int count, boolean share) {
-        givePlayerAward(player, count, serverPlayer -> {
-        }, share);
-    }
-
     public static void givePlayerAward(ServerPlayer player, int count) {
-        givePlayerAward(player, count, serverPlayer -> {
-        });
+        givePlayerAward(player, count, (Consumer<ServerPlayer>) null);
     }
 
-    public static void givePlayerAward(ServerPlayer player, int count, Item item, boolean share) {
-        givePlayerAward(player, count, serverPlayer -> {
-            ItemUtils.addItemEntity(serverPlayer, item, 1, ChatFormatting.GOLD.getColor());
-        }, share);
-    }
     public static void givePlayerAward(ServerPlayer player, int count, Item item) {
         givePlayerAward(player, count, serverPlayer -> {
             ItemUtils.addItemEntity(serverPlayer, item, 1, ChatFormatting.GOLD.getColor());
@@ -712,36 +700,17 @@ public class LivingEntityEventListeners {
     }
 
     public static void givePlayerAward(ServerPlayer player, int count, @Nullable Consumer<ServerPlayer> anotherAward) {
-        givePlayerAward(player, count, anotherAward, true);
-    }
-
-    public static void givePlayerAward(ServerPlayer player, int count, @Nullable Consumer<ServerPlayer> anotherAward, boolean shareToFTBTeam) {
         if (CRMainLevelSaveData.get(player.serverLevel()).isHardDifficulty()) {
             count += 1;
         }
-        final int finalCount = count;
-        if(shareToFTBTeam) {
-            FTBTeamUtils.onlineTeamMembersDoWithSelf(player, member -> {
-                ItemUtils.addItemEntity(member, EpicSkillsItems.ABILIITY_STONE.get(), finalCount, ChatFormatting.YELLOW.getColor().intValue());
-                if (finalCount > 2) {
-                    ItemUtils.addItemEntity(member, CRItems.RARE_ARTIFACT_TICKET.get(), 1, ChatFormatting.YELLOW.getColor().intValue());
-                } else {
-                    ItemUtils.addItemEntity(member, CRItems.ARTIFACT_TICKET.get(), 1, ChatFormatting.YELLOW.getColor().intValue());
-                }
-                if (anotherAward != null) {
-                    anotherAward.accept(member);
-                }
-            });
+        ItemUtils.addItemEntity(player, EpicSkillsItems.ABILIITY_STONE.get(), count, ChatFormatting.YELLOW.getColor().intValue());
+        if (count > 2) {
+            ItemUtils.addItemEntity(player, CRItems.RARE_ARTIFACT_TICKET.get(), 1, ChatFormatting.YELLOW.getColor().intValue());
         } else {
-            ItemUtils.addItemEntity(player, EpicSkillsItems.ABILIITY_STONE.get(), finalCount, ChatFormatting.YELLOW.getColor().intValue());
-            if (finalCount > 2) {
-                ItemUtils.addItemEntity(player, CRItems.RARE_ARTIFACT_TICKET.get(), 1, ChatFormatting.YELLOW.getColor().intValue());
-            } else {
-                ItemUtils.addItemEntity(player, CRItems.ARTIFACT_TICKET.get(), 1, ChatFormatting.YELLOW.getColor().intValue());
-            }
-            if (anotherAward != null) {
-                anotherAward.accept(player);
-            }
+            ItemUtils.addItemEntity(player, CRItems.ARTIFACT_TICKET.get(), 1, ChatFormatting.YELLOW.getColor().intValue());
+        }
+        if (anotherAward != null) {
+            anotherAward.accept(player);
         }
     }
 
