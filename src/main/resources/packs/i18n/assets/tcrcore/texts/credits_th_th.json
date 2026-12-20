@@ -1,0 +1,235 @@
+[
+  {
+    "section": "ทีมผู้พัฒนา (เนื้อหาต้นฉบับทั้งหมดอยู่ด้านล่าง)",
+    "disciplines": [
+      {
+        "discipline": "ผู้สร้าง",
+        "titles": [
+          {
+            "title": "",
+            "names": [
+              "P1nero"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "การเขียนโปรแกรม",
+        "titles": [
+          {
+            "title": "",
+            "names": [
+              "P1nero"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "การออกแบบเนื้อเรื่อง",
+        "titles": [
+          {
+            "title": "",
+            "names": [
+              "P1nero"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "สมุดเควสและสารานุกรมสัตว์ประหลาด",
+        "titles": [
+          {
+            "title": "",
+            "names": [
+              "P1nero",
+              "Windrinn"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "งานศิลป์",
+        "titles": [
+          {
+            "title": "การปั้นโมเดล",
+            "names": [
+              "Ao22333"
+            ]
+          },
+          {
+            "title": "การทำเท็กซ์เจอร์",
+            "names": [
+              "一只路过的小吴",
+              "Ao22333",
+              "XVIII-凌",
+              "yu_moooo",
+              "脚踏梯子hill",
+              "I_Black_Demon_I"
+            ]
+          },
+          {
+            "title": "การลงน้ำหนักกระดูกโมเดล",
+            "names": [
+              "asanginxst"
+            ]
+          },
+          {
+            "title": "ภาพปก",
+            "names": [
+              "v4lk"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "การออกแบบ AI มอนสเตอร์",
+        "titles": [
+          {
+            "title": "บอส",
+            "names": [
+              "XVIII-凌",
+              "ShelMarow"
+            ]
+          },
+          {
+            "title": "ศัตรูร่างมนุษย์ทั่วไป",
+            "names": [
+              "气球恶魔"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "การออกแบบฉากเมืองหลัก",
+        "titles": [
+          {
+            "title": "",
+            "names": [
+              "El_mal（玩建筑的牢E）",
+              "300wan",
+              "yagizomerk"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "ผู้ช่วยด้านแอนิเมชัน",
+        "titles": [
+          {
+            "title": "",
+            "names": [
+              "merlin204",
+              "asanginxst"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "การพัฒนาฝั่งเซิร์ฟเวอร์",
+        "titles": [
+          {
+            "title": "",
+            "names": [
+              "Windrinn"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "ผู้ช่วยถ่ายทำเทรลเลอร์",
+        "titles": [
+          {
+            "title": "",
+            "names": [
+              "Arcadia"
+            ]
+          }
+        ]
+      },
+      {
+        "discipline": "การทดสอบอัลฟ่า",
+        "titles": [
+          {
+            "title": "รวมถึงแต่ไม่จำกัดเพียง",
+            "names": [
+              "Windrinn",
+              "下次一定出货",
+              "Peanuts",
+              "wswda6",
+              "LoSo",
+              "夜音初源NaitoOngen",
+              "ak47xhy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Apex Hosting",
+    "disciplines": [
+      {
+        "discipline": "เช่าเซิร์ฟเวอร์ของคุณ!",
+        "titles": [
+          {
+            "title": "ใช้ลิงก์เพื่อรับส่วนลด!",
+            "names": [
+              "https://apexhost.gg/P1nero"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "พื้นที่โฆษณาว่าง",
+    "disciplines": [
+      {
+        "discipline": "พื้นที่โฆษณาว่าง",
+        "titles": [
+          {
+            "title": "พื้นที่โฆษณาว่าง",
+            "names": [
+              "Advertisement Space Available",
+              "Contact P1nero for inquiries",
+              "gaylordfocker@foxmail.com"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "ขอขอบคุณเป็นพิเศษ",
+    "disciplines": [
+      {
+        "discipline": "",
+        "titles": [
+          {
+            "title": "ผู้สนับสนุนทั้งหมด",
+            "names": [
+              ""
+            ]
+          },
+          {
+            "title": "ผู้แปล",
+            "names": [
+              "zh_cn, en_us - P1nero, Windrinn",
+              "th_th - ZEROX"
+            ]
+          },
+          {
+            "title": "คำอุทิศ",
+            "names": [
+              "Yesman",
+              "超级厉害宝宝(Super Awesome Baby) Team",
+              "Minecraft",
+              "Minecraft Forge",
+              "And all the mods, resource packs, shader packs and their authors used in this pack!"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
